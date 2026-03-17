@@ -1,0 +1,14 @@
+.petit{
+  font-size: 12px;
+  color: green;
+}
+
+.moyen{
+  font-size: 20px;
+  color: orange;
+}
+
+.grand{
+  font-size: 30px;
+  color: red;
+}
