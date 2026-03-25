@@ -180,6 +180,3 @@ progressBtn.addEventListener('click', function() {
 
 
 
-
-
-
